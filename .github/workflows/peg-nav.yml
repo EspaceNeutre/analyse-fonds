@@ -1,0 +1,55 @@
+name: Mise a jour VL des fonds du PEG
+
+# Recupere les valeurs liquidatives des fonds Amundi de l offre PEG / PER et les
+# ecrit dans peg/nav.json et peg/history.json, lus par la page peg/index.html.
+# (Ancien depot peg-per, integre ici le 19/12/2026.)
+
+on:
+  schedule:
+    - cron: "0 19 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: peg-nav
+  cancel-in-progress: false
+
+jobs:
+  update-nav:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: peg
+    steps:
+      - name: Recuperer le depot
+        uses: actions/checkout@v4
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer les dependances
+        run: |
+          pip install curl-cffi playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Lancer le robot
+        run: python scraper.py
+
+      - name: Commiter si modifie
+        run: |
+          git config user.name "nav-bot"
+          git config user.email "nav-bot@users.noreply.github.com"
+          if [ -n "$(git status --porcelain nav.json history.json)" ]; then
+            git add nav.json history.json
+            git commit -m "MAJ VL fonds PEG"
+            for i in 1 2 3; do
+              git pull --rebase && git push && break
+              sleep 10
+            done
+          else
+            echo "Aucun changement de VL."
+          fi
