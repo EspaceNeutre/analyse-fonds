@@ -1,0 +1,65 @@
+{
+  "QS0009080720": {
+    "isin": "QS0009080720",
+    "label": "Amundi Label Monetaire ESR - F",
+    "scope": "PEG+PER",
+    "value": 1323.8882,
+    "currency": "EUR",
+    "date": "2026-12-18",
+    "status": "ok"
+  },
+  "QS0009099829": {
+    "isin": "QS0009099829",
+    "label": "Amundi Protect 90 ESR",
+    "scope": "PEG+PER",
+    "value": 119.21,
+    "currency": "EUR",
+    "date": "2026-12-16",
+    "status": "ok"
+  },
+  "QS0009080746": {
+    "isin": "QS0009080746",
+    "label": "Amundi Label Equilibre ESR - F",
+    "scope": "PEG+PER",
+    "value": 322.44,
+    "currency": "EUR",
+    "date": "2026-12-17",
+    "status": "ok"
+  },
+  "QS0009122746": {
+    "isin": "QS0009122746",
+    "label": "CPR ES Action Climat - F",
+    "scope": "PEG+PER",
+    "value": 177.67,
+    "currency": "EUR",
+    "date": "2026-12-17",
+    "status": "ok"
+  },
+  "QS0009080175": {
+    "isin": "QS0009080175",
+    "label": "Amundi Actions Internationales ESR - F",
+    "scope": "PEG+PER",
+    "value": 39.75,
+    "currency": "EUR",
+    "date": "2026-12-17",
+    "status": "ok"
+  },
+  "QS0009102334": {
+    "isin": "QS0009102334",
+    "label": "Amundi Label Harmonie Solidaire ESR - F",
+    "scope": "PEG+PER",
+    "value": 14.65,
+    "currency": "EUR",
+    "date": "2026-12-17",
+    "status": "ok"
+  },
+  "QS0009116219": {
+    "isin": "QS0009116219",
+    "label": "Amundi Convictions ESR - F (C)",
+    "scope": "PER",
+    "value": 225.47,
+    "currency": "EUR",
+    "date": "2026-12-17",
+    "status": "ok"
+  }
+}
