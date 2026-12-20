@@ -1,0 +1,45 @@
+name: Icone de la page Equilibre (usage unique)
+
+# Sort l icone embarquee dans equilibre.html (lien apple-touch-icon en data:)
+# vers un vrai fichier equilibre-icon.png, et fait pointer la page dessus,
+# comme index.html et world.html. Ce workflow est supprime ensuite.
+
+on:
+  push:
+    branches: [ main ]
+    paths: [ '.github/workflows/icone-equilibre.yml' ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  icone:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Extraction
+        run: |
+          python3 - <<'PY'
+          import base64, re
+          page = open("equilibre.html", encoding="utf-8").read()
+          m = re.search(r'(<link rel="apple-touch-icon" href=")data:image/png;base64,([A-Za-z0-9+/=]+)(">)', page)
+          if not m:
+              raise SystemExit("icone embarquee introuvable")
+          open("equilibre-icon.png", "wb").write(base64.b64decode(m.group(2)))
+          page = page[:m.start()] + m.group(1) + "equilibre-icon.png" + m.group(3) + page[m.end():]
+          open("equilibre.html", "w", encoding="utf-8").write(page)
+          print("icone extraite")
+          PY
+
+      - name: Commit
+        run: |
+          git config user.name "icone-bot"
+          git config user.email "icone-bot@users.noreply.github.com"
+          git add equilibre.html equilibre-icon.png
+          git commit -m "Equilibre : icone dans un fichier, comme les autres pages" || exit 0
+          for i in 1 2 3; do
+            git pull --rebase && git push && break
+            sleep 10
+          done
