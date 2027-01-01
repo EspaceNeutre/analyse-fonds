@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T18:09:22Z",
+ "generated": "2027-01-01T18:01:56Z",
  "poids_date": "2026-11-30",
  "fonds": [
   {
@@ -148,8 +148,8 @@
     7.222
    ],
    "perf_ref_pct": 2.18,
-   "somme_contrib": 4.81,
-   "residu": -2.631,
+   "somme_contrib": 4.774,
+   "residu": -2.596,
    "poids_non_suivi": 1.66,
    "controles": {
     "EUNL.DE": 3.49
@@ -230,10 +230,10 @@
       86.67048,
       87.06471,
       87.43786,
-      86.89858
+      87.21209
      ],
-     "perf_pct": -13.1,
-     "contrib": -3.64
+     "perf_pct": -12.79,
+     "contrib": -3.552
     },
     {
      "libelle": "Finance",
@@ -310,10 +310,10 @@
       98.86821,
       98.90875,
       99.02861,
-      98.41784
+      98.77291
      ],
-     "perf_pct": -1.58,
-     "contrib": -0.261
+     "perf_pct": -1.23,
+     "contrib": -0.202
     },
     {
      "libelle": "Industrie",
@@ -390,10 +390,10 @@
       100.17514,
       100.26276,
       100.3687,
-      99.74967
+      100.10954
      ],
-     "perf_pct": -0.25,
-     "contrib": -0.027
+     "perf_pct": 0.11,
+     "contrib": 0.012
     },
     {
      "libelle": "Sante",
@@ -470,10 +470,10 @@
       109.38542,
       109.12705,
       109.46587,
-      108.79073
+      109.18322
      ],
-     "perf_pct": 8.79,
-     "contrib": 0.917
+     "perf_pct": 9.18,
+     "contrib": 0.958
     },
     {
      "libelle": "Consommation discretionnaire",
@@ -550,10 +550,10 @@
       107.64968,
       107.66425,
       108.3578,
-      107.6895
+      108.07802
      ],
-     "perf_pct": 7.69,
-     "contrib": 0.719
+     "perf_pct": 8.08,
+     "contrib": 0.755
     },
     {
      "libelle": "Telecoms et medias",
@@ -630,10 +630,10 @@
       111.54618,
       111.00871,
       111.11128,
-      110.426
+      110.82439
      ],
-     "perf_pct": 10.43,
-     "contrib": 0.808
+     "perf_pct": 10.82,
+     "contrib": 0.839
     },
     {
      "libelle": "Consommation de base",
@@ -710,10 +710,10 @@
       97.40621,
       97.47348,
       97.67931,
-      97.07686
+      97.42709
      ],
-     "perf_pct": -2.92,
-     "contrib": -0.164
+     "perf_pct": -2.57,
+     "contrib": -0.144
     },
     {
      "libelle": "Energie",
@@ -790,10 +790,10 @@
       101.16027,
       102.28818,
       102.09511,
-      101.46543
+      101.8315
      ],
-     "perf_pct": 1.47,
-     "contrib": 0.061
+     "perf_pct": 1.83,
+     "contrib": 0.077
     },
     {
      "libelle": "Materiaux",
@@ -870,10 +870,10 @@
       95.45379,
       95.2351,
       95.2545,
-      94.66701
+      95.00855
      ],
-     "perf_pct": -5.33,
-     "contrib": -0.171
+     "perf_pct": -4.99,
+     "contrib": -0.16
     },
     {
      "libelle": "Services publics",
@@ -950,10 +950,10 @@
       111.6526,
       111.10919,
       111.40275,
-      110.71567
+      111.1151
      ],
-     "perf_pct": 10.72,
-     "contrib": 0.28
+     "perf_pct": 11.12,
+     "contrib": 0.29
     },
     {
      "libelle": "Autres (immobilier, divers)",
@@ -1044,10 +1044,10 @@
       105.80366,
       105.99255,
       106.40659,
-      107.15843
+      106.72021
      ],
-     "perf_pct": 7.16,
-     "contrib": 6.287
+     "perf_pct": 6.72,
+     "contrib": 5.902
     }
    ]
   },
@@ -1197,8 +1197,8 @@
     36.21
    ],
    "perf_ref_pct": -10.75,
-   "somme_contrib": -9.061,
-   "residu": -1.686,
+   "somme_contrib": -9.267,
+   "residu": -1.48,
    "poids_non_suivi": 3.22,
    "controles": {
     "CEBL.DE": -9.94
@@ -1279,10 +1279,10 @@
       87.91354,
       88.86212,
       90.83779,
-      91.15207
+      89.87215
      ],
-     "perf_pct": -8.85,
-     "contrib": -1.672
+     "perf_pct": -10.13,
+     "contrib": -1.914
     },
     {
      "libelle": "Chaine IA taiwanaise",
@@ -1360,10 +1360,10 @@
       70.609,
       72.53604,
       70.81821,
-      71.86831
+      72.32526
      ],
-     "perf_pct": -28.13,
-     "contrib": -4.0
+     "perf_pct": -27.67,
+     "contrib": -3.935
     },
     {
      "libelle": "Memoire coreenne",
@@ -1441,10 +1441,10 @@
       72.24865,
       73.456,
       72.06375,
-      72.64599
+      72.13723
      ],
-     "perf_pct": -27.35,
-     "contrib": -3.903
+     "perf_pct": -27.86,
+     "contrib": -3.976
     },
     {
      "libelle": "Coree hors memoire",
@@ -1523,10 +1523,10 @@
       79.94896,
       81.89377,
       81.65311,
-      80.90902
+      81.46442
      ],
-     "perf_pct": -19.09,
-     "contrib": -1.493
+     "perf_pct": -18.54,
+     "contrib": -1.449
     },
     {
      "libelle": "Chine — plateformes et banques",
